@@ -1,16 +1,26 @@
-## Hi there 👋
+🌙 Hey, I'm Athithi!
 
-<!--
-**athithig27-lab/athithig27-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,100:6C3BAA&height=180&section=header&text=Welcome%20to%20my%20Universe&fontSize=30&fontColor=ffffff" />
+</p>🖤 About Me
 
-Here are some ideas to get you started:
+- 🎓 BE ECE Student
+- 💻 Aspiring Developer
+- 🌱 Learning Python & SQL
+- 🌌 Exploring technology, creativity and code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+⚡ Tech Stack
+
+"Python" "C++" "SQL" "GitHub"
+
+🌠 My Journey
+
+Learning, experimenting and creating something new every day.
+
+🪐 Fun Fact
+
+Somewhere between dreams and debugging!
+
+---
+
+<p align="center">✨ Thanks for visiting my little universe! ✨</p>
